@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Ministries | AG Ughelli One</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background: #f8f9fa;
+    }
+
+    a { text-decoration: none; }
+
+    /* Page Header */
+    .page-header {
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+        url("https://images.unsplash.com/photo-1520975916090-3105956dac38") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .page-header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .page-header p {
+      font-size: 1.2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Section */
+    section {
+      padding: 90px 20px;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.6rem;
+      margin-bottom: 15px;
+      color: #007bff;
+    }
+
+    section .intro {
+      text-align: center;
+      max-width: 1000px;
+      margin: 0 auto 60px;
+      font-size: 1.1rem;
+    }
+
+    /* Grid */
+    .ministries-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+
+    /* Card */
+    .ministry-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 35px 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.1);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .ministry-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,.15);
+    }
+
+    .ministry-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+      color: #111;
+    }
+
+    .ministry-card p {
+      font-size: 1rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 25px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: background .3s ease;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    /* Footer CTA */
+    .cta {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .cta h2 {
+      color: #ffc107;
+      margin-bottom: 20px;
+    }
+
+    .cta p {
+      max-width: 900px;
+      margin: 0 auto 30px;
+      font-size: 1.1rem;
+    }
+     nav{
+      position:fixed;top:0;width:100%;
+      background:#fff;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 50px;
+      z-index:1000;
+      box-shadow:0 3px 12px rgba(0,0,0,.08)
+    }
+    nav a{margin-left:25px;font-weight:600}
+
+    .nav-links.active {
+  display: flex;
+  flex-direction: column;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Roboto,sans-serif}
+    body{line-height:1.7;color:#333;background:#fff}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+     .small-logo img {
+  width: 50px;       /* small size */
+  height: auto;      /* maintain aspect ratio */
+  border-radius: 5px; /* optional rounded corners */
+  display: block;
+}
+
+.small-logo-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.small-logo-text img {
+  width: 40px;
+  height: auto;
+}
+
+.small-logo-text span {
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+/* HERO CONTENT WRAPPER */
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Improve text rhythm */
+header h3 {
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+}
+
+header p {
+  line-height: 1.7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+section {
+  padding: 70px 20px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+}
+.card {
+  padding: 25px;
+  border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+}
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+p  { font-size: 0.95rem; line-height: 1.7; }
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav div {
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+}
+.profile-card img,
+.gallery img {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .profile-card img,
+  .gallery img {
+    height: 220px;
+  }
+}
+.btn {
+  padding: 14px 28px;
+  border-radius: 30px;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .btn {
+    width: 90%;
+    max-width: 340px;
+    margin: 12px auto;
+    display: block;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+
+
+<nav>
+    <!-- Small Logo -->
+<div class="small-logo">
+  <img src="ag.jpg" alt="UGHELLI DISTRICT Logo">
+</div>
+ 
+  <div>
+     <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="sermons.html">Sermons</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+  <!-- Header -->
+  <div class="page-header">
+    <h1 data-aos="fade-down">Our Ministries</h1>
+    <p data-aos="fade-up" data-aos-delay="200">
+      At Assemblies of God Ughelli One, our ministries are designed to nurture spiritual growth,
+      build godly relationships, and empower believers of all ages to serve God effectively.
+    </p>
+  </div>
+
+  <!-- Ministries Section -->
+  <section>
+    <h2 data-aos="fade-up">Ministry Departments</h2>
+    <p class="intro" data-aos="fade-up" data-aos-delay="100">
+      Each ministry plays a vital role in fulfilling the church’s mission. Discover how God is
+      working through every department to raise disciples and impact lives.
+    </p>
+
+    <div class="ministries-grid">
+
+      <div class="ministry-card" data-aos="fade-up">
+        <h3>Men’s Ministry</h3>
+        <p>
+          The Men’s Ministry equips men to lead godly lives, take responsibility in their homes,
+          church, and society, and grow into mature Christian leaders.
+        </p>
+        <a href="men.html" class="btn">See More</a>
+      </div>
+
+      <div class="ministry-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Women’s Ministry</h3>
+        <p>
+          This ministry empowers women spiritually, emotionally, and socially through fellowship,
+          prayer, mentoring, and impactful outreach programs.
+        </p>
+        <a href="women.html" class="btn">See More</a>
+      </div>
+
+      <div class="ministry-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>Youth Ministry</h3>
+        <p>
+          Focused on raising spiritually grounded youths through Bible teaching, leadership training,
+          worship, and relevant discussions for today’s generation.
+        </p>
+        <a href="youth.html" class="btn">See More</a>
+      </div>
+
+      <div class="ministry-card" data-aos="fade-up" data-aos-delay="300">
+        <h3>Teenagers Ministry</h3>
+        <p>
+          A safe and engaging platform for teenagers to grow in faith, character, and purpose while
+          navigating the challenges of adolescence.
+        </p>
+        <a href="teens.html" class="btn">See More</a>
+      </div>
+
+      <div class="ministry-card" data-aos="fade-up">
+        <h3>Royal Rangers</h3>
+        <p>
+          A Christ-centered, activity-based program that mentors boys into responsible Christian men
+          through discipline, leadership, and service.
+        </p>
+        <a href="rangers.html" class="btn">See More</a>
+      </div>
+
+
+      <div class="ministry-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>Sunday School</h3>
+        <p>
+          Reaching the lost through evangelism, church planting, and mission outreach programs both
+          locally and beyond.
+        </p>
+        <a href="sunday.html" class="btn">See More</a>
+      </div>
+
+      <div class="ministry-card" data-aos="fade-up" data-aos-delay="300">
+        <h3>YS/Missionate</h3>
+        <p>
+          Enhancing worship experiences through music, sound, media production, and technical support
+          to glorify God.
+        </p>
+        <a href="ys.html" class="btn">See More</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2 data-aos="fade-up">Get Involved Today</h2>
+    <p data-aos="fade-up" data-aos-delay="100">
+      God has placed gifts inside you. There is a place for you to serve, grow, and make impact in
+      Assemblies of God Ughelli One.
+    </p>
+    <a href="contact.html" class="btn">Join a Ministry</a>
+  </div>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+  <script src="main.js"></script>
+
+</body>
+</html>

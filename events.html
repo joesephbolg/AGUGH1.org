@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Church Events | AG Ughelli One</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; }
+
+    /* Header */
+    .page-header {
+      background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+      url("https://images.unsplash.com/photo-1520975698519-59c4f8c7b0c4") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 130px 20px;
+    }
+
+    .page-header h1 {
+      font-size: 3.2rem;
+      margin-bottom: 15px;
+    }
+
+    .page-header p {
+      max-width: 1000px;
+      margin: auto;
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.6rem;
+      margin-bottom: 15px;
+      color: #007bff;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 1000px;
+      margin: 0 auto 60px;
+      font-size: 1.1rem;
+    }
+
+    /* Event Grid */
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+
+    .event-card {
+      background: #fff;
+      padding: 35px 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.1);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .event-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,.15);
+    }
+
+    .event-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .event-meta {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .event-card p {
+      margin-bottom: 20px;
+      font-size: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 25px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: background .3s ease;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    /* Highlight Section */
+    .highlight {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .highlight h2 {
+      color: #ffc107;
+      margin-bottom: 20px;
+    }
+
+    .highlight p {
+      max-width: 950px;
+      margin: 0 auto 30px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+     nav{
+      position:fixed;top:0;width:100%;
+      background:#fff;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 50px;
+      z-index:1000;
+      box-shadow:0 3px 12px rgba(0,0,0,.08)
+    }
+    nav a{margin-left:25px;font-weight:600}
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Roboto,sans-serif}
+    body{line-height:1.7;color:#333;background:#fff}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+ .small-logo img {
+  width: 50px;       /* small size */
+  height: auto;      /* maintain aspect ratio */
+  border-radius: 5px; /* optional rounded corners */
+  display: block;
+}
+
+.small-logo-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.small-logo-text img {
+  width: 40px;
+  height: auto;
+}
+
+.small-logo-text span {
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* HERO CONTENT WRAPPER */
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Improve text rhythm */
+header h3 {
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+}
+
+header p {
+  line-height: 1.7;
+}
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+section {
+  padding: 70px 20px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+}
+.card {
+  padding: 25px;
+  border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+}
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+p  { font-size: 0.95rem; line-height: 1.7; }
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav div {
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+}
+.profile-card img,
+.gallery img {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .profile-card img,
+  .gallery img {
+    height: 220px;
+  }
+}
+.btn {
+  padding: 14px 28px;
+  border-radius: 30px;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .btn {
+    width: 90%;
+    max-width: 340px;
+    margin: 12px auto;
+    display: block;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+
+
+<nav>
+   <!-- Small Logo -->
+<div class="small-logo">
+  <img src="ag.jpg" alt="UGHELLI DISTRICT Logo">
+</div>
+  <div>
+     <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="sermons.html">Sermons</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+  <!-- Header -->
+  <div class="page-header">
+    <h1 data-aos="fade-down">Church Events & Programs</h1>
+    <p data-aos="fade-up" data-aos-delay="200">
+      Stay informed and connected with all Assemblies of God programs — from
+      District and Sectional gatherings to Local Church activities.
+    </p>
+  </div>
+
+  <!-- District Events -->
+  <section>
+    <h2 data-aos="fade-up">District Events</h2>
+    <p class="section-intro" data-aos="fade-up" data-aos-delay="100">
+      District programs bring together churches across regions for spiritual
+      empowerment, leadership development, and kingdom advancement.
+    </p>
+
+    <div class="events-grid">
+      <div class="event-card" data-aos="fade-up">
+        <h3>District Convention</h3>
+        <div class="event-meta">📅 Annual • 📍 District Headquarters</div>
+        <p>
+          A powerful gathering featuring anointed ministers, worship sessions,
+          leadership training, and strategic teachings for churches across the district.
+        </p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+
+      <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>District Youth Conference</h3>
+        <div class="event-meta">📅 Mid-Year • 📍 Rotational Venue</div>
+        <p>
+          Focused on empowering young believers with purpose, discipline,
+          and spiritual direction through teachings and worship.
+        </p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sectional Events -->
+  <section>
+    <h2 data-aos="fade-up">Sectional Events</h2>
+    <p class="section-intro" data-aos="fade-up" data-aos-delay="100">
+      Sectional programs strengthen unity among nearby churches and provide
+      opportunities for fellowship, prayer, and collaborative ministry.
+    </p>
+
+    <div class="events-grid">
+      <div class="event-card" data-aos="fade-up">
+        <h3>Sectional Prayer Summit</h3>
+        <div class="event-meta">📅 Quarterly • 📍 Host Church</div>
+        <p>
+          An intensive prayer gathering focused on revival, intercession,
+          and spiritual renewal within the section.
+        </p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+
+      <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Sectional Leadership Training</h3>
+        <div class="event-meta">📅 Bi-Annual • 📍 Section Venue</div>
+        <p>
+          Training sessions designed to equip pastors, workers, and leaders
+          with tools for effective ministry and church growth.
+        </p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Church Events -->
+  <section>
+    <h2 data-aos="fade-up">Local Church Events</h2>
+    <p class="section-intro" data-aos="fade-up" data-aos-delay="100">
+      Our local church programs are designed to nurture faith, encourage fellowship,
+      and build strong spiritual foundations within the church family.
+    </p>
+
+    <div class="events-grid">
+      <div class="event-card" data-aos="fade-up">
+        <h3>Sunday Worship Service</h3>
+        <div class="event-meta">📅 Weekly • ⏰ 8AM & 10AM</div>
+        <p>
+          A vibrant worship experience featuring praise, teaching of the Word,
+          prayer, and fellowship.
+        </p>
+        <a href="#" class="btn">Service Info</a>
+      </div>
+
+      <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Midweek Bible Study</h3>
+        <div class="event-meta">📅 Wednesdays • ⏰ 6PM</div>
+        <p>
+          A deeper study of God’s Word designed to build spiritual understanding
+          and encourage practical Christian living.
+        </p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+
+      <div class="event-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>Special Revival Program</h3>
+        <div class="event-meta">📅 Monthly • 📍 Church Auditorium</div>
+        <p>
+          A time of intense worship, prayer, and prophetic ministration
+          aimed at spiritual renewal and revival.
+        </p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlight -->
+  <div class="highlight">
+    <h2 data-aos="fade-up">Be Part of What God Is Doing</h2>
+    <p data-aos="fade-up" data-aos-delay="100">
+      Our events are more than gatherings — they are divine opportunities
+      for transformation, growth, and impact. Join us and experience God.
+    </p>
+    <a href="contact.html" class="btn">Contact Church Office</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Assemblies of God Ughelli One • All Church Programs & Events
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+  <script src="main.js"></script>
+
+</body>
+</html>

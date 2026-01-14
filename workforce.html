@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Church Workforce | AG Church Ughelli One</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f5f7fb;
+      color:#222;
+      line-height:1.7;
+    }
+
+    /* HERO */
+    header{
+      min-height:70vh;
+      background:
+        linear-gradient(rgba(0,0,0,.85), rgba(0,0,0,.85)),
+        url("workforce-bg.jpg") center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:80px 20px;
+      color:#fff;
+    }
+
+    header h1{
+      font-size:clamp(2.7rem,6vw,4.5rem);
+      letter-spacing:3px;
+    }
+
+    header h3{
+      color:#ffc107;
+      margin:15px 0;
+      letter-spacing:2px;
+    }
+
+    header p{
+      max-width:900px;
+      margin:auto;
+      opacity:.9;
+      font-size:1.05rem;
+    }
+
+    /* GENERAL */
+    section{
+      padding:80px 20px;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+    }
+
+    section h2{
+      text-align:center;
+      font-size:2.4rem;
+      margin-bottom:35px;
+      color:#111;
+    }
+
+    section p{
+      text-align:center;
+      max-width:950px;
+      margin:0 auto 20px;
+      font-size:1.02rem;
+    }
+
+    .light{
+      background:#fff;
+    }
+
+    /* GRID */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:28px;
+      margin-top:45px;
+    }
+
+    .card{
+      background:#fff;
+      padding:30px;
+      border-radius:18px;
+      text-align:center;
+      box-shadow:0 12px 30px rgba(0,0,0,.08);
+      transition:.35s;
+    }
+
+    .card:hover{
+      transform:translateY(-12px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:14px;
+      margin-bottom:18px;
+    }
+
+    /* ROLE BOX */
+    .role-box{
+      background:#f0f2f7;
+      padding:40px;
+      border-radius:20px;
+      margin-top:45px;
+    }
+
+    /* CTA */
+    .cta{
+      background:#111;
+      color:#fff;
+      text-align:center;
+      padding:85px 20px;
+    }
+
+    .cta h2{
+      color:#ffc107;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:15px 40px;
+      border-radius:50px;
+      background:linear-gradient(135deg,#ffc107,#ff9800);
+      color:#111;
+      font-weight:700;
+      letter-spacing:1px;
+      text-decoration:none;
+      transition:.35s;
+      box-shadow:0 12px 28px rgba(0,0,0,.4);
+    }
+
+    .btn:hover{
+      transform:translateY(-4px);
+      box-shadow:0 16px 38px rgba(0,0,0,.55);
+    }
+
+    footer{
+      background:#222;
+      color:#fff;
+      text-align:center;
+      padding:45px 20px;
+      font-size:.9rem;
+    }
+
+    /* MOBILE */
+    @media(max-width:768px){
+      header{
+        min-height:60vh;
+      }
+      section{
+        padding:60px 15px;
+      }
+      .btn{
+        width:90%;
+        max-width:340px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>Church Workforce</h1>
+    <h3>Find Something Doing</h3>
+    <p>
+      The workforce of Assemblies of God Church Ughelli One is the backbone of
+      ministry operations. This is where service, discipline, worship, and
+      excellence come together to advance God’s work.
+    </p>
+  </div>
+</header>
+
+<section class="light">
+  <div class="container">
+    <h2>Why Join the Workforce?</h2>
+    <p>
+      Serving in the church workforce is more than volunteering — it is ministry.
+      It is an opportunity to grow spiritually, develop leadership skills, and
+      contribute meaningfully to God’s kingdom.
+    </p>
+
+    <div class="role-box">
+      <p>
+        Members of the workforce operate under discipline, commitment, and spiritual
+        maturity. Training, accountability, and teamwork are core values across
+        all departments.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Service Units & Departments</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="protocol.jpg" alt="Protocol Unit">
+        <h3>Protocol Unit</h3>
+        <p>
+          Responsible for order, coordination, and smooth movement during services
+          and special programs.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="ushers.jpg" alt="Ushers">
+        <h3>Ushers</h3>
+        <p>
+          First point of contact for members and visitors, ensuring hospitality,
+          seating arrangement, and service flow.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="sundayschool.jpg" alt="Sunday School Workers">
+        <h3>Sunday School Workers</h3>
+        <p>
+          Teachers and coordinators dedicated to foundational Christian education
+          for children, youths, and adults.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="instrumentalist.jpg" alt="Instrumentalists">
+        <h3>Instrumentalists</h3>
+        <p>
+          Musicians who support worship through instruments such as drums,
+          keyboards, guitars, and more.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>Music Ministry & Choirs</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="senior-choir.jpg" alt="Senior Choir">
+        <h3>Senior Choir</h3>
+        <p>
+          Leads congregational worship with hymns and spiritual songs,
+          maintaining doctrinal depth and musical excellence.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="melody-makers.jpg" alt="Melody Makers">
+        <h3>Melody Makers</h3>
+        <p>
+          A vibrant choir focused on contemporary worship and uplifting praise
+          expressions.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="elohim-band.jpg" alt="Elohim Revival Band">
+        <h3>Elohim Revival Band</h3>
+        <p>
+          A revival-driven music group ministering through intense worship,
+          prophetic sounds, and revival songs.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="praise-team.jpg" alt="Praise Team">
+        <h3>Ughelli One Praise Team</h3>
+        <p>
+          Leads energetic praise sessions that usher the congregation into joyful,
+          expressive worship.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Ready to Serve?</h2>
+  <p>
+    There is a place for you in God’s house. Join the workforce, discover your
+    gifts, and make impact through service.
+  </p>
+  <a href="contact.html" class="btn">Join the Workforce</a>
+</section>
+
+<footer>
+  &copy; 2026 Assemblies of God Church Ughelli One<br>
+  Workforce • Service • Excellence
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunday School | AG Church Ughelli 1</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f5f7fa;
+      color:#222;
+      line-height:1.7;
+    }
+
+    /* HERO */
+    header{
+      min-height:65vh;
+      background:
+        linear-gradient(rgba(0,0,0,.85), rgba(0,0,0,.85)),
+        url("sundayschool-bg.jpg") center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:60px 20px;
+      color:#fff;
+    }
+
+    header h1{
+      font-size:clamp(2.6rem,6vw,4rem);
+      letter-spacing:3px;
+    }
+
+    header h3{
+      color:#ffc107;
+      margin:15px 0;
+      letter-spacing:2px;
+    }
+
+    header p{
+      max-width:800px;
+      margin:auto;
+      opacity:.9;
+    }
+
+    /* GENERAL */
+    section{
+      padding:70px 20px;
+    }
+
+    .container{
+      max-width:1100px;
+      margin:auto;
+    }
+
+    section h2{
+      text-align:center;
+      font-size:2.2rem;
+      margin-bottom:30px;
+      color:#111;
+    }
+
+    section p{
+      text-align:center;
+      max-width:900px;
+      margin:0 auto 18px;
+      font-size:1.02rem;
+    }
+
+    .light{
+      background:#fff;
+    }
+
+    /* INFO BOX */
+    .info-box{
+      background:#f1f1f1;
+      padding:35px;
+      border-radius:15px;
+      margin-top:30px;
+    }
+
+    /* TEACHERS */
+    .teachers{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .teacher{
+      background:#fff;
+      border-radius:15px;
+      padding:25px;
+      text-align:center;
+      box-shadow:0 10px 25px rgba(0,0,0,.08);
+      transition:.3s;
+    }
+
+    .teacher:hover{
+      transform:translateY(-10px);
+    }
+
+    .teacher img{
+      width:100%;
+      border-radius:12px;
+      margin-bottom:15px;
+    }
+
+    .teacher h4{
+      margin-bottom:6px;
+      color:#111;
+    }
+
+    /* CLASSES */
+    .classes{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .class-card{
+      background:#fff;
+      padding:25px;
+      border-radius:12px;
+      text-align:center;
+      box-shadow:0 8px 20px rgba(0,0,0,.07);
+    }
+
+    /* ACTIVITIES */
+    .activities{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .activity{
+      background:#fff;
+      padding:25px;
+      border-radius:12px;
+      text-align:center;
+      box-shadow:0 8px 20px rgba(0,0,0,.07);
+    }
+
+    /* GALLERY */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:15px;
+      margin-top:35px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:12px;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#111;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    nav{
+position:fixed;top:0;width:100%;z-index:1000;
+background:#fff;display:flex;justify-content:space-between;
+padding:18px 50px;box-shadow:0 3px 12px rgba(0,0,0,.08)
+}
+nav a{margin-left:25px;font-weight:600}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Roboto,sans-serif}
+body{background:#fff;color:#333;line-height:1.7}
+img{max-width:100%;display:block;border-radius:15px}
+a{text-decoration:none;color:inherit}
+
+    /* MOBILE */
+    @media(max-width:600px){
+      section{
+        padding:50px 15px;
+      }
+
+      header{
+        padding:80px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+  <nav>
+  <div><img src="ag.jpg" width="45"></div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <div>
+    <h1>SUNDAY SCHOOL</h1>
+    <h3>Assemblies of God Church Ughelli 1</h3>
+    <p>Building Strong Biblical Foundations for All Ages</p>
+  </div>
+</header>
+
+<section class="light">
+  <div class="container">
+    <h2>About Sunday School</h2>
+    <p>
+      The Sunday School Department is the teaching arm of the church,
+      dedicated to systematic Bible study, sound doctrine and spiritual growth
+      for children, youths and adults.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Our Purpose</h2>
+    <div class="info-box">
+      <p>
+        Sunday School exists to ground believers in the Word of God,
+        helping them understand biblical truths, Christian living,
+        doctrine and discipleship principles.
+      </p>
+      <p>
+        Through structured lessons, discussions and practical applications,
+        members are equipped to live victorious Christian lives.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>Sunday School Classes</h2>
+
+    <div class="classes">
+      <div class="class-card">
+        <h4>Children Class</h4>
+        <p>Bible stories, character building and foundational Christian teachings.</p>
+      </div>
+
+      <div class="class-card">
+        <h4>Teenagers Class</h4>
+        <p>Age-appropriate teachings on faith, identity, purity and Christian living.</p>
+      </div>
+
+      <div class="class-card">
+        <h4>Youth Class</h4>
+        <p>In-depth Bible studies, life application and leadership development.</p>
+      </div>
+
+      <div class="class-card">
+        <h4>Adult Class</h4>
+        <p>Doctrinal teachings, Christian maturity and practical life lessons.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Teachers & Coordinators</h2>
+
+    <div class="teachers">
+      <div class="teacher">
+        <img src="teacher1.jpg" alt="">
+        <h4>Sunday School Superintendent</h4>
+        <p>Overall coordination & lesson planning</p>
+      </div>
+
+      <div class="teacher">
+        <img src="teacher2.jpg" alt="">
+        <h4>Assistant Superintendent</h4>
+        <p>Teacher supervision & administration</p>
+      </div>
+
+      <div class="teacher">
+        <img src="teacher3.jpg" alt="">
+        <h4>Senior Teacher</h4>
+        <p>Adult & youth Bible studies</p>
+      </div>
+
+      <div class="teacher">
+        <img src="teacher4.jpg" alt="">
+        <h4>Children Teacher</h4>
+        <p>Children biblical foundation</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>Activities & Programs</h2>
+
+    <div class="activities">
+      <div class="activity">Weekly Bible Lessons</div>
+      <div class="activity">Quarterly Review Classes</div>
+      <div class="activity">Teachers Training Workshops</div>
+      <div class="activity">Bible Quiz & Competitions</div>
+      <div class="activity">Special Bible Seminars</div>
+      <div class="activity">Discipleship Classes</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Sunday School Gallery</h2>
+
+    <div class="gallery">
+      <img src="ss1.jpg">
+      <img src="ss2.jpg">
+      <img src="ss3.jpg">
+      <img src="ss4.jpg">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Assemblies of God Church Ughelli 1 | Sunday School Department</p>
+</footer>
+
+</body>
+</html>

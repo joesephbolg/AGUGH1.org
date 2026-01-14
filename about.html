@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us | Assemblies of God Ughelli One</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about Assemblies of God Ughelli One, our leadership, vision, mission, and commitment to spiritual growth and community impact.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Roboto,sans-serif}
+    body{line-height:1.7;color:#333}
+    a{text-decoration:none;color:inherit}
+    img{width:100%;display:block;border-radius:16px}
+
+    nav{
+      position:fixed;top:0;width:100%;
+      background:#fff;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 50px;
+      box-shadow:0 3px 12px rgba(0,0,0,.08);
+      z-index:1000
+    }
+    nav a{margin-left:25px;font-weight:600}
+
+    header{
+      height:70vh;
+      background:url('https://images.unsplash.com/photo-1507692049790-de58290a4334') center/cover no-repeat;
+      position:relative;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:#fff;
+      padding:20px
+    }
+    header::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,.65)
+    }
+    header .content{position:relative;max-width:900px}
+    header h1{font-size:3.2rem}
+    header p{font-size:1.3rem;margin-top:20px}
+
+    section{padding:100px 60px}
+    section h2{
+      text-align:center;
+      font-size:2.6rem;
+      margin-bottom:60px;
+      color:#0056b3
+    }
+
+    /* HERO CONTENT WRAPPER */
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Improve text rhythm */
+header h3 {
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+}
+
+header p {
+  line-height: 1.7;
+}
+
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px
+    }
+
+
+    /* Dark section styling */
+.vision-mission {
+  background-color: #111;          /* Dark background */
+  color: #fff;                     /* White text */
+  text-align: center;              /* Center content */
+  padding: 100px 20px;             /* Spacious padding */
+  line-height: 1.7;                /* Comfortable paragraph spacing */
+}
+
+/* Section heading */
+.vision-mission h2 {
+  font-size: 2.8rem;
+  margin-bottom: 50px;
+  font-weight: 700;
+  color: #ffc107;                  /* Gold heading to pop on dark bg */
+}
+
+/* Grid layout for cards */
+.vision-mission .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual cards */
+.vision-mission .card {
+  background-color: #1a1a1a;       /* Slightly lighter than section bg */
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vision-mission .card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #ffc107;                  /* Gold headings for cards */
+}
+
+.vision-mission .card p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Hover effect for cards */
+.vision-mission .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+
+    .card{
+      background:#fff;
+      padding:35px;
+      border-radius:20px;
+      box-shadow:0 12px 25px rgba(0,0,0,.1)
+    }
+
+    .dark{
+      background:#111;
+      color:#fff
+    }
+    .dark h2{color:#ffc107}
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      border-radius:30px;
+      background:#ffc107;
+      color:#000;
+      font-weight:700;
+      margin-top:20px
+    }
+
+    footer{
+      background:#222;
+      color:#fff;
+      padding:60px;
+      text-align:center
+    }
+
+    .small-logo img {
+  width: 50px;       /* small size */
+  height: auto;      /* maintain aspect ratio */
+  border-radius: 5px; /* optional rounded corners */
+  display: block;
+}
+
+.small-logo-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.small-logo-text img {
+  width: 40px;
+  height: auto;
+}
+
+.small-logo-text span {
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+section {
+  padding: 70px 20px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+}
+.card {
+  padding: 25px;
+  border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+}
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+p  { font-size: 0.95rem; line-height: 1.7; }
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav div {
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+}
+.profile-card img,
+.gallery img {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .profile-card img,
+  .gallery img {
+    height: 220px;
+  }
+}
+.btn {
+  padding: 14px 28px;
+  border-radius: 30px;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .btn {
+    width: 90%;
+    max-width: 340px;
+    margin: 12px auto;
+    display: block;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+
+<nav>
+   <!-- Small Logo -->
+<div class="small-logo">
+  <img src="ag.jpg" alt="UGHELLI DISTRICT Logo">
+</div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="sermons.html">Sermons</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <div class="content" data-aos="fade-up">
+    <h1>About Assemblies of God Ughelli One</h1>
+    <p>A church committed to worship, discipleship, leadership, and community transformation</p>
+  </div>
+</header>
+
+<section>
+  <h2 data-aos="fade-up">Our Story</h2>
+  <div class="grid">
+    <div class="card">
+      Assemblies of God Ughelli One was established to raise believers rooted in God’s Word,
+      empowered by the Holy Spirit, and committed to kingdom service.
+      Over the years, the church has grown spiritually and numerically, impacting lives
+      through worship, teaching, prayer, and community outreach.
+    </div>
+    <div class="card">
+      From humble beginnings, the ministry has evolved into a vibrant congregation,
+      nurturing families, youths, and leaders who are passionate about Christ and
+      dedicated to advancing the Gospel locally and globally.
+    </div>
+  </div>
+</section>
+
+<section class="dark vision-mission" data-aos="fade-up">
+  <h2>Vision • Mission • Core Values</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Our Vision</h3>
+      <p>To be a Spirit-filled church raising disciples who influence their world for Christ.</p>
+    </div>
+    <div class="card">
+      <h3>Our Mission</h3>
+      <p>To preach the Gospel, disciple believers, develop leaders, and impact communities.</p>
+    </div>
+    <div class="card">
+      <h3>Core Values</h3>
+      <p>Faith • Integrity • Service • Excellence • Love • Unity</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 data-aos="fade-up">Church Leadership</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1" alt="Senior Reverend">
+      <h3>Senior Reverend</h3>
+      <p>Rev. [Senior Pastor Name]</p>
+      <p>Vision bearer and spiritual leader of the church, committed to teaching and leadership development.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6" alt="Assistant Reverend">
+      <h3>Assistant Reverend</h3>
+      <p>Rev. [Assistant Pastor Name]</p>
+      <p>Supporting leadership, administration, and pastoral care.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <h2 data-aos="fade-up">Deacon Board & Church Administration</h2>
+
+  <div class="grid">
+    <div class="card" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" alt="Deacon 1">
+      <h3>Deacon 1</h3>
+      <p>Chairman of Deacons</p>
+      <a href="contact.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="100">
+      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" alt="Deacon 2">
+      <h3>Deacon 2</h3>
+      <p>Secretary</p>
+      <a href="contact.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="200">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="Deacon 3">
+      <h3>Deacon 3</h3>
+      <p>Treasurer</p>
+      <a href="contact.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330" alt="Deacon 4">
+      <h3>Deacon 4</h3>
+      <p>Member</p>
+      <a href="contact.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="400">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" alt="Deacon 5">
+      <h3>Deacon 5</h3>
+      <p>Member</p>
+      <a href="contact.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="500">
+      <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce" alt="Deacon 6">
+      <h3>Deacon 6</h3>
+      <p>Member</p>
+      <a href="contact.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="600">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" alt="Deacon 7">
+      <h3>Deacon 7</h3>
+      <p>Member</p>
+      <a href="contact.html" class="btn">View Profile</a>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <h2 data-aos="fade-up">Why Worship With Us?</h2>
+  <div class="grid">
+    <div class="card">Bible-based teaching and sound doctrine</div>
+    <div class="card">Spirit-filled worship and prayer atmosphere</div>
+    <div class="card">Strong youth and family-focused ministries</div>
+    <div class="card">Community outreach and social impact</div>
+  </div>
+</section>
+
+<section class="dark">
+  <h2 data-aos="fade-up">Join the Vision</h2>
+  <p style="text-align:center;max-width:900px;margin:0 auto">
+    Assemblies of God Ughelli One is more than a church — it is a family.
+    We invite you to worship with us, grow spiritually, and become part of
+    what God is doing through this ministry.
+  </p>
+  <div style="text-align:center">
+    <a href="contact.html" class="btn">Get Connected</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Assemblies of God Ughelli One<br>
+  A place of worship • Growth • Impact
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({once:true,duration:1000});</script>
+<script src="main.js"></script>
+
+</body>
+</html>

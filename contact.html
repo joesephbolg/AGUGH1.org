@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | AG Ughelli One</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; }
+
+    /* Header */
+    .page-header {
+      background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+      url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 130px 20px;
+    }
+
+    .page-header h1 {
+      font-size: 3.2rem;
+      margin-bottom: 15px;
+    }
+
+    .page-header p {
+      max-width: 950px;
+      margin: auto;
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.6rem;
+      margin-bottom: 15px;
+      color: #007bff;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 1000px;
+      margin: 0 auto 60px;
+      font-size: 1.1rem;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+
+    /* Cards */
+    .contact-card {
+      background: #fff;
+      padding: 35px 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.1);
+    }
+
+    .contact-card h3 {
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+      color: #111;
+    }
+
+    .contact-card p {
+      margin-bottom: 15px;
+      font-size: 1rem;
+    }
+
+    /* Form */
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    form textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 50px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      transition: background .3s ease;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    /* Map */
+    .map-box {
+      margin-top: 60px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,.1);
+    }
+
+    /* Highlight */
+    .highlight {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .highlight h2 {
+      color: #ffc107;
+      margin-bottom: 20px;
+    }
+
+    .highlight p {
+      max-width: 950px;
+      margin: 0 auto 30px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+     nav{
+      position:fixed;top:0;width:100%;
+      background:#fff;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 50px;
+      z-index:1000;
+      box-shadow:0 3px 12px rgba(0,0,0,.08)
+    }
+    nav a{margin-left:25px;font-weight:600}
+
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Roboto,sans-serif}
+    body{line-height:1.7;color:#333;background:#fff}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+ .small-logo img {
+  width: 50px;       /* small size */
+  height: auto;      /* maintain aspect ratio */
+  border-radius: 5px; /* optional rounded corners */
+  display: block;
+}
+
+.small-logo-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.small-logo-text img {
+  width: 40px;
+  height: auto;
+}
+
+.small-logo-text span {
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+/* HERO CONTENT WRAPPER */
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Improve text rhythm */
+header h3 {
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+}
+
+header p {
+  line-height: 1.7;
+}
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+section {
+  padding: 70px 20px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+}
+.card {
+  padding: 25px;
+  border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+}
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+p  { font-size: 0.95rem; line-height: 1.7; }
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav div {
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+}
+.profile-card img,
+.gallery img {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .profile-card img,
+  .gallery img {
+    height: 220px;
+  }
+}
+.btn {
+  padding: 14px 28px;
+  border-radius: 30px;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .btn {
+    width: 90%;
+    max-width: 340px;
+    margin: 12px auto;
+    display: block;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+
+
+<nav>
+    <!-- Small Logo -->
+<div class="small-logo">
+  <img src="ag.jpg" alt="UGHELLI DISTRICT Logo">
+</div>
+  <div>
+     <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="sermons.html">Sermons</a>
+    <a href="events.html">Events</a>
+  </div>
+</nav>
+
+  <!-- Header -->
+  <div class="page-header">
+    <h1 data-aos="fade-down">Contact Us</h1>
+    <p data-aos="fade-up" data-aos-delay="200">
+      We would love to hear from you. Whether you need prayer, information,
+      counseling, or simply want to connect, our doors are always open.
+    </p>
+  </div>
+
+  <!-- Contact Section -->
+  <section>
+    <h2 data-aos="fade-up">Get in Touch</h2>
+    <p class="section-intro" data-aos="fade-up" data-aos-delay="100">
+      Reach out to Assemblies of God Ughelli One through any of the channels below.
+      Our team is ready to respond and support you.
+    </p>
+
+    <div class="contact-grid">
+
+      <!-- Church Info -->
+      <div class="contact-card" data-aos="fade-up">
+        <h3>Church Office</h3>
+        <p><strong>📍 Address:</strong> Assemblies of God Church, Ughelli One, Delta State</p>
+        <p><strong>📞 Phone:</strong> +234 000 000 0000</p>
+        <p><strong>✉ Email:</strong> info@agughellione.org</p>
+        <p><strong>🕒 Office Hours:</strong><br>
+          Monday – Friday: 9AM – 4PM
+        </p>
+
+        <p><strong>Service Times:</strong><br>
+          Sunday Worship: 8AM & 10AM<br>
+          Midweek Service: Wednesday 6PM
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Send Us a Message</h3>
+        <form>
+          <input type="text" placeholder="Your Full Name" required>
+          <input type="email" placeholder="Your Email Address" required>
+          <input type="text" placeholder="Subject">
+          <textarea placeholder="Message or Prayer Request" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Map -->
+    <div class="map-box" data-aos="fade-up">
+      <iframe
+        src="https://www.google.com/maps?q=Ughelli,Delta%20State&output=embed"
+        width="100%" height="400" style="border:0;" allowfullscreen loading="lazy">
+      </iframe>
+    </div>
+
+  </section>
+
+  <!-- Highlight -->
+  <div class="highlight">
+    <h2 data-aos="fade-up">You Are Always Welcome</h2>
+    <p data-aos="fade-up" data-aos-delay="100">
+      Assemblies of God Ughelli One is more than a church — it is a family.
+      We look forward to worshipping, praying, and growing together with you.
+    </p>
+    <a href="events.html" class="btn">View Upcoming Events</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Assemblies of God Ughelli One • Contact & Connect
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+<script src="main.js"></script>
+
+</body>
+</html>

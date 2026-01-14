@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Girls Ministry | AG Church Ughelli One</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f6f7fb;
+      color:#222;
+      line-height:1.7;
+    }
+
+    /* HERO */
+    header{
+      min-height:70vh;
+      background:
+        linear-gradient(rgba(0,0,0,.8), rgba(0,0,0,.85)),
+        url("girls-bg.jpg") center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:80px 20px;
+      color:#fff;
+    }
+
+    header h1{
+      font-size:clamp(2.6rem,6vw,4.2rem);
+      letter-spacing:3px;
+    }
+
+    header h3{
+      color:#ff69b4;
+      margin:15px 0;
+      letter-spacing:2px;
+    }
+
+    header p{
+      max-width:900px;
+      margin:auto;
+      opacity:.9;
+      font-size:1.05rem;
+    }
+
+    /* SECTIONS */
+    section{
+      padding:75px 20px;
+    }
+
+    .container{
+      max-width:1150px;
+      margin:auto;
+    }
+
+    section h2{
+      text-align:center;
+      font-size:2.3rem;
+      margin-bottom:35px;
+      color:#111;
+    }
+
+    section p{
+      text-align:center;
+      max-width:950px;
+      margin:0 auto 18px;
+      font-size:1.03rem;
+    }
+
+    .light{
+      background:#fff;
+    }
+
+    /* GRID */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:#fff;
+      padding:28px;
+      border-radius:18px;
+      text-align:center;
+      box-shadow:0 10px 28px rgba(0,0,0,.08);
+      transition:.35s;
+    }
+
+    .card:hover{
+      transform:translateY(-12px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:14px;
+      margin-bottom:15px;
+    }
+
+    /* LEADERS */
+    .leader img{
+      height:260px;
+    }
+
+    /* PROGRAMS */
+    .program-box{
+      background:#f1f2f6;
+      padding:35px;
+      border-radius:18px;
+      margin-top:40px;
+    }
+
+    /* CTA */
+    .cta{
+      background:#111;
+      color:#fff;
+      text-align:center;
+      padding:80px 20px;
+    }
+
+    .cta h2{
+      color:#ff69b4;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 36px;
+      border-radius:40px;
+      background:linear-gradient(135deg,#ff69b4,#ff1493);
+      color:#fff;
+      font-weight:700;
+      letter-spacing:1px;
+      text-decoration:none;
+      transition:.35s;
+      box-shadow:0 10px 25px rgba(0,0,0,.35);
+    }
+
+    .btn:hover{
+      transform:translateY(-4px);
+      box-shadow:0 14px 35px rgba(0,0,0,.5);
+    }
+
+    footer{
+      background:#222;
+      color:#fff;
+      text-align:center;
+      padding:45px 20px;
+      font-size:.9rem;
+    }
+
+       nav{
+position:fixed;top:0;width:100%;z-index:1000;
+background:#fff;display:flex;justify-content:space-between;
+padding:18px 50px;box-shadow:0 3px 12px rgba(0,0,0,.08)
+}
+nav a{margin-left:25px;font-weight:600}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Roboto,sans-serif}
+body{background:#fff;color:#333;line-height:1.7}
+img{max-width:100%;display:block;border-radius:15px}
+a{text-decoration:none;color:inherit}
+
+
+    /* MOBILE */
+    @media(max-width:768px){
+      header{
+        min-height:60vh;
+      }
+      section{
+        padding:60px 15px;
+      }
+      .btn{
+        width:90%;
+        max-width:320px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+   <nav>
+  <div><img src="ag.jpg" width="45"></div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+
+<header>
+  <div>
+    <h1>Girls Ministry</h1>
+    <h3>Assemblies of God Church Ughelli One</h3>
+    <p>
+      Raising confident, godly, disciplined young girls who are rooted in Christ,
+      purpose-driven, and prepared for leadership in church, family, and society.
+    </p>
+  </div>
+</header>
+
+<section class="light">
+  <div class="container">
+    <h2>About the Girls Ministry</h2>
+    <p>
+      The Girls Ministry of Assemblies of God Church Ughelli One is dedicated to
+      nurturing young girls spiritually, emotionally, and morally. We help them
+      grow in the fear of God, develop healthy self-worth, and live according to
+      biblical principles.
+    </p>
+
+    <p>
+      Through discipleship, mentorship, prayer, teaching, and fellowship, the
+      ministry equips girls to become strong Christian women who impact their
+      generation positively.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Leadership & Coordinators</h2>
+
+    <div class="grid">
+      <div class="card leader">
+        <img src="girls-leader.jpg" alt="Girls Ministry Leader">
+        <h3>Girls Ministry Leader</h3>
+        <p>Oversees spiritual growth, mentorship, and programs.</p>
+      </div>
+
+      <div class="card leader">
+        <img src="assistant-girls.jpg" alt="Assistant Coordinator">
+        <h3>Assistant Coordinator</h3>
+        <p>Supports leadership, counseling, and program coordination.</p>
+      </div>
+
+      <div class="card leader">
+        <img src="girls-teacher.jpg" alt="Girls Teacher">
+        <h3>Girls Teacher</h3>
+        <p>Handles teaching, Bible lessons, and character development.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>Programs & Activities</h2>
+
+    <div class="program-box">
+      <div class="grid">
+        <div class="card">
+          <h3>Bible Study & Discipleship</h3>
+          <p>Teaching biblical values, identity in Christ, and godly living.</p>
+        </div>
+
+        <div class="card">
+          <h3>Prayer & Worship Sessions</h3>
+          <p>Helping girls develop a strong prayer life and love for worship.</p>
+        </div>
+
+        <div class="card">
+          <h3>Mentorship & Counseling</h3>
+          <p>Guidance on academics, relationships, self-esteem, and purpose.</p>
+        </div>
+
+        <div class="card">
+          <h3>Life Skills & Character Training</h3>
+          <p>Teaching discipline, leadership, modesty, and personal responsibility.</p>
+        </div>
+
+        <div class="card">
+          <h3>Special Retreats & Seminars</h3>
+          <p>Annual retreats focused on spiritual growth and empowerment.</p>
+        </div>
+
+        <div class="card">
+          <h3>Outreach & Service</h3>
+          <p>Visitation, charity work, and community service activities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Gallery & Events</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="girls-event1.jpg" alt="Girls Program">
+        <p>Girls Annual Conference & Fellowship</p>
+      </div>
+
+      <div class="card">
+        <img src="girls-event2.jpg" alt="Girls Workshop">
+        <p>Leadership & Character Workshop</p>
+      </div>
+
+      <div class="card">
+        <img src="girls-event3.jpg" alt="Girls Worship">
+        <p>Prayer & Worship Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Join the Girls Ministry</h2>
+  <p>
+    We welcome every young girl to grow spiritually, build confidence, and discover
+    her God-given purpose through the Girls Ministry.
+  </p>
+  <a href="contact.html" class="btn">Get Involved</a>
+</section>
+
+<footer>
+  &copy; 2026 Assemblies of God Church Ughelli One<br>
+  Girls Ministry • Raising Godly Women
+</footer>
+
+</body>
+</html>

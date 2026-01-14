@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rev. Dickson | Senior Pastor – AG Ughelli One</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Roboto", sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    /* HERO */
+    header {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+                  url("senior.jpg") center/cover no-repeat;
+      color: #fff;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: clamp(2.8rem, 6vw, 4.2rem);
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+    }
+
+    header h3 {
+      color: #ffc107;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+      opacity: .9;
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: -80px auto 80px;
+      background: #fff;
+      border-radius: 16px;
+      padding: 60px;
+      box-shadow: 0 30px 60px rgba(0,0,0,.12);
+    }
+
+    /* PROFILE GRID */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 350px 1fr;
+      gap: 50px;
+      margin-bottom: 60px;
+    }
+
+    .profile-img img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 15px 40px rgba(0,0,0,.2);
+    }
+
+    .profile-info h2 {
+      color: #0d6efd;
+      margin-top: 0;
+    }
+
+    .profile-info h4 {
+      color: #ffc107;
+      margin-bottom: 20px;
+    }
+
+    /* SECTION TITLES */
+    .section-title {
+      font-size: 1.6rem;
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+
+    /* FOCUS AREAS */
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .focus-card {
+      background: #f0f4ff;
+      padding: 25px;
+      border-radius: 14px;
+    }
+
+    .focus-card h4 {
+      margin-top: 0;
+      color: #0d6efd;
+    }
+
+    /* QUOTE */
+    .quote {
+      margin: 70px 0;
+      padding: 50px;
+      background: linear-gradient(135deg, #0d6efd, #0a58ca);
+      color: #fff;
+      border-radius: 16px;
+      text-align: center;
+      font-size: 1.2rem;
+      font-style: italic;
+    }
+
+    /* TIMELINE */
+    .timeline {
+      border-left: 4px solid #0d6efd;
+      padding-left: 30px;
+      margin-top: 40px;
+    }
+
+    .timeline-item {
+      margin-bottom: 25px;
+    }
+
+    .timeline-item strong {
+      color: #0d6efd;
+    }
+
+    /* CTA */
+    .cta {
+      margin-top: 70px;
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 34px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #ffc107, #ff9800);
+      color: #222;
+      font-weight: bold;
+      text-decoration: none;
+      transition: .3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 30px rgba(0,0,0,.3);
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media(max-width: 900px) {
+      .profile-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+      /* NAV */
+    nav{
+      position:fixed;top:0;width:100%;
+      background:#fff;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 50px;
+      z-index:1000;
+      box-shadow:0 3px 12px rgba(0,0,0,.08)
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Roboto,sans-serif}
+    body{line-height:1.7;color:#333;background:#fff}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+    nav a{margin-left:25px;font-weight:600}
+     .small-logo img {
+  width: 50px;       /* small size */
+  height: auto;      /* maintain aspect ratio */
+  border-radius: 5px; /* optional rounded corners */
+  display: block;
+}
+
+.small-logo-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.small-logo-text img {
+  width: 40px;
+  height: auto;
+}
+
+.small-logo-text span {
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+/* HERO CONTENT WRAPPER */
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Improve text rhythm */
+header h3 {
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+}
+
+header p {
+  line-height: 1.7;
+}
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+section {
+  padding: 70px 20px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px;
+  }
+}
+.card {
+  padding: 25px;
+  border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+}
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+p  { font-size: 0.95rem; line-height: 1.7; }
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav div {
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+}
+.profile-card img,
+.gallery img {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .profile-card img,
+  .gallery img {
+    height: 220px;
+  }
+}
+.btn {
+  padding: 14px 28px;
+  border-radius: 30px;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .btn {
+    width: 90%;
+    max-width: 340px;
+    margin: 12px auto;
+    display: block;
+  }
+}
+
+  </style>
+</head>
+
+<body>
+  <nav>
+  <!-- Small Logo -->
+<div class="small-logo">
+  <img src="ag.jpg" alt="UGHELLI DISTRICT Logo">
+</div>
+  <div>
+     <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="sermons.html">Sermons</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header data-aos="fade-down">
+  <div>
+    <h1>Rev. Dickson</h1>
+    <h3>Senior Pastor</h3>
+    <p>
+      Assemblies of God Church Ughelli One — shepherding lives,
+      raising disciples, and advancing God’s kingdom through
+      the power of the Word and the Holy Spirit.
+    </p>
+  </div>
+</header>
+
+<section class="container">
+
+  <!-- PROFILE -->
+  <div class="profile-grid" data-aos="fade-up">
+    <div class="profile-img">
+      <img src="senior.jpg" alt="Rev. Dickson">
+    </div>
+
+    <div class="profile-info">
+      <h2>About the Senior Pastor</h2>
+      <h4>Called • Anointed • Commissioned</h4>
+
+      <p>
+        Rev. Dickson is the Senior Pastor of Assemblies of God Church Ughelli One,
+        divinely called to shepherd God’s people with wisdom, humility, and spiritual authority.
+      </p>
+
+      <p>
+        His ministry is deeply rooted in sound doctrine, fervent prayer,
+        discipleship, and a passion for soul-winning. Under his leadership,
+        the church continues to experience spiritual growth and community impact.
+      </p>
+    </div>
+  </div>
+
+  <!-- FOCUS -->
+  <h3 class="section-title">Ministry Focus Areas</h3>
+  <div class="focus-grid" data-aos="fade-up">
+    <div class="focus-card">
+      <h4>Preaching & Teaching</h4>
+      <p>Delivering the undiluted Word of God with clarity, power, and relevance.</p>
+    </div>
+    <div class="focus-card">
+      <h4>Discipleship</h4>
+      <p>Raising spiritually mature believers grounded in faith and service.</p>
+    </div>
+    <div class="focus-card">
+      <h4>Leadership Development</h4>
+      <p>Mentoring leaders for ministry effectiveness and kingdom expansion.</p>
+    </div>
+    <div class="focus-card">
+      <h4>Pastoral Care</h4>
+      <p>Providing guidance, counseling, and spiritual oversight to God’s people.</p>
+    </div>
+  </div>
+
+  <!-- QUOTE -->
+  <div class="quote" data-aos="zoom-in">
+    “The measure of ministry is not numbers alone,
+    but lives transformed by the power of Christ.”
+  </div>
+
+  <!-- JOURNEY -->
+  <h3 class="section-title">Ministerial Journey</h3>
+  <div class="timeline" data-aos="fade-up">
+    <div class="timeline-item">
+      <strong>Calling:</strong> Responded to God’s call into full-time ministry.
+    </div>
+    <div class="timeline-item">
+      <strong>Training:</strong> Equipped through theological and ministerial formation.
+    </div>
+    <div class="timeline-item">
+      <strong>Leadership:</strong> Appointed Senior Pastor of AG Church Ughelli One.
+    </div>
+    <div class="timeline-item">
+      <strong>Impact:</strong> Ongoing transformation of lives and community outreach.
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta" data-aos="fade-up">
+    <a href="sermons.html" class="btn">Listen to Messages</a>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Assemblies of God Church Ughelli One
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true });</script>
+
+</body>
+</html>
